@@ -1,0 +1,282 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    max-width: 1400px;
+    background-color: #eeeff1;
+    margin: 0 auto;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    height: 80px;
+}
+
+.navbar .navbarHeading {
+    color: #1a1c20;
+    font-size: 22px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.navbar .iconSectionsContainer a {
+    margin: 0px 10px;
+    text-decoration: none;
+    color: #1a1c20;
+}
+
+.navbar .iconSectionsContainer a span {
+    margin-left: 5px;
+}
+
+.navbar .iconSectionsContainer .emailBtn {
+    color: #fff;
+    background-color: #1a1c20;
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+
+.intro-section {
+    display: flex;
+    margin: 50px 0px 100px 0px;
+    align-items: center;
+    gap: 40px;
+    padding: 0px 50px;
+}
+
+.intro-section .text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.intro-section .profile-image img {
+    width: 250px;
+    border-radius: 50px;
+}
+.intro-section .text h2{
+font-size: 45px;
+
+}
+.intro-section .text p{
+
+}
+.intro-section .text .links{
+    margin-top: 25px;
+}
+.intro-section .text .links a {
+    display: inline-block;
+    padding: 5px 10px;
+    border: 2px solid #4a76ee;
+    border-radius: 5px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    transition: 0.1s;
+    text-decoration: none;
+    color: #4a76ee;
+}
+.skillsSection{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 100px;
+    padding: 0px 50px;
+    justify-content: center;
+    align-items: center;
+}
+.skillsSection h2{
+    font-size: 35px;
+    text-align: center;
+}
+.skillsSection p{
+    margin-bottom: 28px;
+}
+.skillsSection .dev-skills-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.skillsSection .dev-skills-container .cells{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 200px;
+    padding: 10px 20px;
+    margin: 10px;
+    border: 1.5px solid #d3d3d3;
+    border-radius: 5px;
+
+}
+.skillsSection .dev-skills-container .cells img{
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    border-radius: 2px;
+}
+.testimonySection{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 100px;
+    padding: 0px 50px;
+}
+.testimonySection h2{
+   font-size: 35px;
+   margin-bottom: 30px;
+}
+.testimonySection .testimonialContentContainer{
+   display: flex;
+   gap: 50px;
+   align-items: center;
+}
+.testimonySection .testimonialContentContainer .testimonyImageContainer{
+ text-align: center;
+}
+.testimonySection .testimonialContentContainer .testimonyImageContainer img{
+    width: 200px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    
+}
+
+.testimonySection .testimonialContentContainer .testimonyTextContainer{
+    flex: 1;
+}
+.testimonySection .testimonialContentContainer.testimonyImageContainer .testimoony-image-header{
+   
+    font-weight: 600;
+
+}
+.contactSection{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 100px;
+    padding: 0px 50px;
+}
+.contactSection h2{
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+.contactSection .contactContentContainer{
+   display: flex;
+   gap: 50px;
+
+}
+.contactSection .contactContentContainer .contactTextContainer{
+    flex: 1;
+}
+.contactSection .contactContentContainer .contactFormContainer{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.contactSection .contactContentContainer .contactFormContainer input{
+  border: 2px solid #4a76ee;
+  background-color: transparent;
+  padding: 10px;
+  margin-bottom: 15px;
+  outline: none;
+  resize: none;
+
+}
+.contactSection .contactContentContainer .contactFormContainer textarea{
+    border: 2px solid #4a76ee;
+  background-color: transparent;
+  padding: 10px;
+  margin-bottom: 15px;
+  outline: none;
+  resize: none;
+}
+.contactSection .contactContentContainer .contactFormContainer button{
+    font-size: 16px;
+    color: #fff;
+    background-color: #4a76ee;
+    border: none;
+    height: 50px;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+@media (max-width: 740px){
+     .intro-section{
+        flex-direction: column-reverse;
+    }
+    .intro-section .text{
+       h2{
+        font-size: 30px;
+       }
+       
+    }
+    .intro-section .profile-image{
+         img{
+            width: 300px;
+         }
+       }
+
+    .testimonySection{
+        text-align: center;
+    }
+    .testimonySection .testimonialContentContainer{
+        flex-direction: column;
+        
+    }
+    .contactSection .contactContentContainer{
+        flex-direction: column;
+    }
+}
+
+@media (max-width:600px){
+    .navbar{
+        padding: 0px 20px;
+    }
+    .navbar .iconSectionsContainer{
+        span{
+            display: none;
+        }
+        .emailBtn{
+            background-color: transparent;
+            padding: 0px;
+            color: #1a1c20;
+        }
+        a{
+            font-size: 22px;
+        }
+    }
+    .intro-section{
+        padding: 0px 20px;
+        flex-direction: column-reverse;
+    }
+    .intro-section .text{
+       h2{
+        font-size: 30px;
+       }
+    }
+
+    .skillsSection{
+        padding: 0px 20px;
+    }
+    .testimonySection{
+        padding: 0px 20px;
+        text-align: center;
+    }
+    .testimonySection .testimonialContentContainer{
+        flex-direction: column;
+        
+    }
+    .contactSection{
+        padding: 0px 20px;
+    }
+    .contactSection .contactContentContainer{
+        flex-direction: column;
+    }
+}
