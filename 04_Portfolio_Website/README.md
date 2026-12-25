@@ -36,22 +36,24 @@ A clean, responsive personal portfolio website built using **HTML5** and **CSS3*
 └── README.md
 
 ```
-Getting Started
+## Getting Started
 Clone the repository
 
-Bash
+```
 git clone [https://github.com/Kamini8707/mini-projects.git](https://github.com/Kamini8707/mini-projects.git)
+```
 Navigate to the project folder
 
-Bash
+```
 cd mini-projects/04_Portfolio_Website
+```
 Open in browser
 Open index.html directly in your browser, or use the Live Server extension in VS Code for automatic reloading while editing.
 
-Customization
+## Customization
 Personal Info: Update the heading, bio, and social links (GitHub, LinkedIn, Email) inside index.html.
 
-Images: Replace the files in the images/ folder with your own photos and skill icons.
+
 
 Colors & Fonts: Adjust accent colors (#4a76ee), background (#eeeff1), and text colors (#1a1c20) in style.css.
 
