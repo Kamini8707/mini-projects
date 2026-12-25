@@ -51,13 +51,13 @@ Open in browser
 Open index.html directly in your browser, or use the Live Server extension in VS Code for automatic reloading while editing.
 
 ## Customization
-Personal Info: Update the heading, bio, and social links (GitHub, LinkedIn, Email) inside index.html.
+- Personal Info: Update the heading, bio, and social links (GitHub, LinkedIn, Email) inside index.html.
 
 
 
-Colors & Fonts: Adjust accent colors (#4a76ee), background (#eeeff1), and text colors (#1a1c20) in style.css.
+- Colors & Fonts: Adjust accent colors (#4a76ee), background (#eeeff1), and text colors (#1a1c20) in style.css.
 
-Contact Form: Currently static HTML/CSS—connect it to a backend or a service like Formspree / EmailJS to receive submissions.
+- Contact Form: Currently static HTML/CSS—connect it to a backend or a service like Formspree / EmailJS to receive submissions.
 
-Author
+## Author
 Kamini Prajapati — GitHub
