@@ -12,6 +12,6 @@ A clean, dark-themed calculator built with vanilla HTML, CSS, and JavaScript. Fe
 ## Project Structure
 
 ```text
-├── index.html   # Calculator markup and button layout
-├── style.css    # Dark theme styling, flexbox layout, and transitions
-└── script.js    # Event listeners and calculation logic
+├── index.html   
+├── style.css    
+└── script.js    
