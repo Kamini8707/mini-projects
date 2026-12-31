@@ -21,3 +21,12 @@ A simple, interactive Tic Tac Toe game built with HTML, CSS, and JavaScript. Pla
 ├── ting.mp3        # Sound effect played on each move
 ├── gameover.mp3    # Sound effect played on win or draw
 └── music.mp3       # Background music asset
+```
+## Technologies Used
+- HTML5
+
+- CSS3 (Flexbox, Keyframe Animations)
+
+- JavaScript (ES6) (DOM Manipulation, Audio API)
+
+- Google Fonts (Poppins)
